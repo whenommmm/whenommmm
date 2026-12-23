@@ -1,6 +1,6 @@
 <h1 align="center">Vansh Srivastava</h1>
 
-<p align="center"><b>Game designer.</b> I design worlds you can play with.</p>
+<p align="center"><b></b> I design worlds you can play with.</p>
 
 <p align="center">
   <a href="https://whenom-interactive.vercel.app">Playable portfolio</a> ·
