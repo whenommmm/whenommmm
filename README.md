@@ -14,7 +14,7 @@ Every game I make starts with the player: what should they feel, and what should
 
 AI writes most of my code. That leaves my time for the parts that make a game: what you're asked to do, how hard it gets, and how it *feels*.
 
-**Open to game design internships**, remote or in Bengaluru.
+
 
 ## Games
 
